@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Countdown Timmer</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="css/all.min.css">
+</head>
+
+<body>
+
+    <!-- Timmer Form     -->
+    <div class="form-area">
+        <form id="counter-form">
+            <div>
+                <label for="counter-title-input">Counter Title:</label>
+                <input type="text" name="title" id="counter-title-input" placeholder="title for counter?">
+            </div>
+
+            <div>
+                <label for="counter-date">Pick a Date:</label>
+                <input type="date" name="date-picker" id="counter-date">
+            </div>
+
+            <div>
+                <label for="counter-time">Choose your time:</label>
+                <input type="time" name="time-picker" id="counter-time">
+            </div>
+
+            <button type="submit" class="start-button" id="counter-submit">Start</button>
+        </form>
+    </div>
+
+    <!-- main counter -->
+    <div class="counter" id="counter" hidden>
+        <div class="container " id="container">
+            <h1 class="text " id="counter-title"></h1>
+            <div class="circular-progress">
+                <ul class="progress-value">
+                    <li><span>0</span> d :</li>
+                    <li><span>0</span> h :</li>
+                    <li><span>0</span> m :</li>
+                    <li><span>0</span> s</li>
+                </ul>
+            </div>
+
+            <button type="reset" id="counter-close" class="btn"><i class="fa-solid fa-xmark"></i></button>
+            <button type="reset" id="counter-reset" class="btn"><i class="fa-solid fa-rotate-right"></i></button>
+        </div>
+    </div>
+
+
+    <script src="script.js"></script>
+</body>
+
+</html>
